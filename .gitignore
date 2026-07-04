@@ -1,0 +1,22 @@
+# ignore pycache
+__pycache__/
+
+# ignore generated images
+*.png
+*.ply
+*.txt
+*.json
+*.npz
+*.log
+*.bin
+!0.txt
+!1.txt
+!2.txt
+!3.txt
+!4.txt
+#!default_config.yaml
+*.yaml
+!base_config.yaml
+configs/example_config.yaml
+!segment-waymo_lidar_calib.json
+random_code/

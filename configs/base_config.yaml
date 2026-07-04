@@ -1,0 +1,19 @@
+scene: ""
+sensors:
+  ""
+
+save_dirs:
+  OUT_DIR_LIDAR: ""
+  OUT_DIR_CAM: ""
+  OUT_DIR_SKY: ""
+  OUT_DIR_Intrinsics: ""
+  OUT_DIR_Extrinsics: ""
+  OUT_DIR_EGO_POSE: ""
+  OUT_DIR_EXTRINSICS_LIDAR: ""
+
+cam_resolution:
+  front_cams: [480, 320]
+  side_cams: [480, 260]
+
+modus: ""
+weather: ""
