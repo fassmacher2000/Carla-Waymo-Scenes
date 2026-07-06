@@ -1,6 +1,7 @@
 # Carla_waymo_scenes
 
 Record scenes in Carla that have the same sensors(amount, positon, modality) as waymo.
+Prerequisite: You need a running version of CARLA. Prebuild is fine.
 
 It happens in two steps:
 ## :one: Recording raw data 
